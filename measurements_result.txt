@@ -1,0 +1,22 @@
+Greedy algo: Amount: 34, Coins: {25: 1, 5: 1, 2: 2}, Time: 0.01 ms
+Dynamic algo: Amount: 34, Coins: {2: 2, 5: 1, 25: 1}, Time: 0.07 ms
+Greedy algo: Amount: 78, Coins: {50: 1, 25: 1, 2: 1, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 78, Coins: {1: 1, 2: 1, 25: 1, 50: 1}, Time: 0.07 ms
+Greedy algo: Amount: 123, Coins: {50: 2, 10: 2, 2: 1, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 123, Coins: {1: 1, 2: 1, 10: 2, 50: 2}, Time: 0.10 ms
+Greedy algo: Amount: 113, Coins: {50: 2, 10: 1, 2: 1, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 113, Coins: {1: 1, 2: 1, 10: 1, 50: 2}, Time: 0.08 ms
+Greedy algo: Amount: 546, Coins: {50: 10, 25: 1, 10: 2, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 546, Coins: {1: 1, 10: 2, 25: 1, 50: 10}, Time: 0.15 ms
+Greedy algo: Amount: 768, Coins: {50: 15, 10: 1, 5: 1, 2: 1, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 768, Coins: {1: 1, 2: 1, 5: 1, 10: 1, 50: 15}, Time: 0.22 ms
+Greedy algo: Amount: 345, Coins: {50: 6, 25: 1, 10: 2}, Time: 0.01 ms
+Dynamic algo: Amount: 345, Coins: {10: 2, 25: 1, 50: 6}, Time: 0.25 ms
+Greedy algo: Amount: 786, Coins: {50: 15, 25: 1, 10: 1, 1: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 786, Coins: {1: 1, 10: 1, 25: 1, 50: 15}, Time: 0.19 ms
+Greedy algo: Amount: 325, Coins: {50: 6, 25: 1}, Time: 0.01 ms
+Dynamic algo: Amount: 325, Coins: {25: 1, 50: 6}, Time: 0.11 ms
+Greedy algo: Amount: 534, Coins: {50: 10, 25: 1, 5: 1, 2: 2}, Time: 0.01 ms
+Dynamic algo: Amount: 534, Coins: {2: 2, 5: 1, 25: 1, 50: 10}, Time: 0.31 ms
+Greedy algo: Amount: 1234, Coins: {50: 24, 25: 1, 5: 1, 2: 2}, Time: 0.01 ms
+Dynamic algo: Amount: 1234, Coins: {2: 2, 5: 1, 25: 1, 50: 24}, Time: 0.80 ms
